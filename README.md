@@ -1,8 +1,8 @@
 # Mini-SOC Lab
-Lab de cybersécurité auto-hebergé : attaque similée, détection et réponse automatique.
+Lab de cybersécurité auto-hebergé : attaque simulée, détection et réponse automatique.
 
 ## Objectif
-Similer une attaque (brute force SSH), la détecter avec Wazuh, puis automatiser la réponse.
+Simuler une attaque (brute force SSH), la détecter avec Wazuh, puis automatiser la réponse.
 
 ## Architecture prévue
 - Serveur Wazuh (Ubuntu Server 24.04)
